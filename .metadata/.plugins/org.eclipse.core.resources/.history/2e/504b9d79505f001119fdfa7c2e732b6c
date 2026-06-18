@@ -1,0 +1,230 @@
+/* General */
+body{
+    margin:0;
+    padding:0;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background:#f4f6f9;
+}
+
+/* Headings */
+h1,h2,h3{
+    text-align:center;
+    color:#2c3e50;
+}
+
+/* Navigation Bar */
+.navbar{
+    background:#2c3e50;
+    padding:15px;
+}
+
+.navbar a{
+    color:white;
+    text-decoration:none;
+    margin:0 15px;
+    font-weight:bold;
+}
+
+.navbar a:hover{
+    color:#00d4ff;
+}
+
+/* Login Form */
+form{
+    width:400px;
+    margin:50px auto;
+    background:white;
+    padding:25px;
+    border-radius:10px;
+    box-shadow:0px 0px 10px rgba(0,0,0,0.2);
+}
+
+label{
+    font-weight:bold;
+    color:#333;
+}
+
+input[type=text],
+input[type=password],
+input[type=email],
+input[type=number]{
+    width:100%;
+    padding:10px;
+    margin-top:5px;
+    margin-bottom:15px;
+    border:1px solid #ccc;
+    border-radius:5px;
+    box-sizing:border-box;
+}
+
+input[type=submit],
+button{
+    width:100%;
+    padding:10px;
+    background:#3498db;
+    color:white;
+    border:none;
+    border-radius:5px;
+    cursor:pointer;
+    font-size:16px;
+}
+
+input[type=submit]:hover,
+button:hover{
+    background:#2980b9;
+}
+
+/* Dashboard Cards */
+.dashboard{
+    display:flex;
+    justify-content:space-around;
+    margin:20px;
+    flex-wrap:wrap;
+}
+
+.card{
+    width:220px;
+    padding:20px;
+    margin:10px;
+    color:white;
+    border-radius:10px;
+    text-align:center;
+    box-shadow:0px 4px 8px rgba(0,0,0,0.2);
+}
+
+.card-blue{
+    background:#3498db;
+}
+
+.card-green{
+    background:#27ae60;
+}
+
+.card-red{
+    background:#e74c3c;
+}
+
+.card-orange{
+    background:#f39c12;
+}
+
+/* Table */
+table{
+    width:95%;
+    margin:20px auto;
+    border-collapse:collapse;
+    background:white;
+    box-shadow:0px 2px 5px rgba(0,0,0,0.2);
+}
+
+table th{
+    background:#34495e;
+    color:white;
+    padding:12px;
+}
+
+table td{
+    padding:10px;
+    text-align:center;
+    border:1px solid #ddd;
+}
+
+table tr:nth-child(even){
+    background:#f2f2f2;
+}
+
+table tr:hover{
+    background:#d6eaf8;
+}
+
+/* Buttons */
+.btn{
+    padding:8px 15px;
+    text-decoration:none;
+    border-radius:5px;
+    color:white;
+    font-size:14px;
+}
+
+.btn-add{
+    background:#27ae60;
+}
+
+.btn-edit{
+    background:#f39c12;
+}
+
+.btn-delete{
+    background:#e74c3c;
+}
+
+.btn-view{
+    background:#3498db;
+}
+
+/* Links */
+a{
+    text-decoration:none;
+}
+
+/* Container */
+.container{
+    width:90%;
+    margin:auto;
+}
+
+/* Sidebar */
+.sidebar{
+    width:220px;
+    height:100vh;
+    position:fixed;
+    background:#2c3e50;
+    padding-top:20px;
+}
+
+.sidebar h3{
+    color:white;
+}
+
+.sidebar a{
+    display:block;
+    color:white;
+    padding:12px;
+    margin:5px;
+    border-radius:5px;
+}
+
+.sidebar a:hover{
+    background:#3498db;
+}
+
+/* Main Content */
+.content{
+    margin-left:240px;
+    padding:20px;
+}
+
+/* Employee Profile */
+.profile{
+    width:600px;
+    margin:auto;
+    background:white;
+    padding:20px;
+    border-radius:10px;
+    box-shadow:0px 0px 10px rgba(0,0,0,0.2);
+}
+
+.profile p{
+    font-size:16px;
+    padding:8px;
+    border-bottom:1px solid #ddd;
+}
+
+/* Footer */
+.footer{
+    text-align:center;
+    background:#2c3e50;
+    color:white;
+    padding:15px;
+    margin-top:30px;
+}

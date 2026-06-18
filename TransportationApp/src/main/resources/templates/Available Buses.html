@@ -1,0 +1,32 @@
+<table border="1">
+
+<tr>
+<th>Bus</th>
+<th>Departure</th>
+<th>Arrival</th>
+<th>Fare</th>
+<th>Seats</th>
+<th>Action</th>
+</tr>
+
+<tr th:each="bus:${buses}">
+
+<td th:text="${bus.busName}"></td>
+
+<td th:text="${bus.departureTime}"></td>
+
+<td th:text="${bus.arrivalTime}"></td>
+
+<td th:text="${bus.fare}"></td>
+
+<td th:text="${bus.availableSeats}"></td>
+
+<td>
+<a th:href="@{/book/{id}(id=${bus.id})}">
+Book
+</a>
+</td>
+
+</tr>
+
+</table>

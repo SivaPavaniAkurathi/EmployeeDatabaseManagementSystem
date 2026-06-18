@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head>
+<meta charset="UTF-8">
+<title>Cart</title>
+
+<style>
+
+body{
+    font-family:Arial;
+    background:#f3f3f3;
+}
+
+table{
+    width:80%;
+    margin:auto;
+    background:white;
+    border-collapse:collapse;
+}
+
+th,td{
+    border:1px solid gray;
+    padding:10px;
+    text-align:center;
+}
+
+.navbar{
+    background:#131921;
+    padding:15px;
+}
+
+.navbar a{
+    color:white;
+    margin-right:20px;
+    text-decoration:none;
+}
+
+</style>
+
+</head>
+<body>
+
+<div class="navbar">
+    <a href="/">Home</a>
+    <a href="/products">Products</a>
+</div>
+
+<h1 align="center">My Cart</h1>
+
+<table>
+
+<tr>
+    <th>ID</th>
+    <th>Product</th>
+    <th>Price</th>
+    <th>Action</th>
+</tr>
+
+<tr th:each="item : ${items}">
+
+    <td th:text="${item.id}"></td>
+
+    <td th:text="${item.productName}"></td>
+
+    <td th:text="${item.price}"></td>
+
+    <td>
+        <a th:href="@{/deleteCart/{id}(id=${item.id})}">
+            Delete
+        </a>
+    </td>
+
+</tr>
+
+</table>
+
+</body>
+</html>

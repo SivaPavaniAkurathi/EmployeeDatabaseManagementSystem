@@ -1,0 +1,22 @@
+package com.example.demo;
+
+import org.springframework.boot.SpringApplication;
+import org.springframework.boot.autoconfigure.SpringBootApplication;
+import org.springframework.context.ConfigurableApplicationContext;
+
+@SpringBootApplication
+public class StsJdbcDb1Application {
+
+	public static void main(String[] args) {
+		ConfigurableApplicationContext context=SpringApplication.run(StsJdbcDb1Application.class, args);
+		EMPLOYEEDao dao=(EMPLOYEEDao)context.getBean(EMPLOYEEDao.class);
+		java.util.Scanner sc=new java.util.Scanner(System.in);
+		int sno=sc.nextInt();
+		String name=sc.next();
+		double salaray=sc.nextDouble();
+		String desigination=sc.next();
+		String location=sc.next();
+		
+	}
+
+}

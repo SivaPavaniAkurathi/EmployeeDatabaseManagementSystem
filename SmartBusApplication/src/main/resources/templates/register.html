@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head>
+<meta charset="UTF-8">
+<title>Register</title>
+<link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+
+<div class="container">
+
+<h2>User Registration</h2>
+
+<form action="/register"
+      method="post"
+      th:object="${user}">
+
+<input type="text"
+       th:field="*{name}"
+       placeholder="Enter Name">
+
+<input type="email"
+       th:field="*{email}"
+       placeholder="Enter Email">
+
+<input type="password"
+       th:field="*{password}"
+       placeholder="Enter Password">
+
+<input type="text"
+       th:field="*{phone}"
+       placeholder="Enter Phone">
+
+<button type="submit">
+Register
+</button>
+
+</form>
+
+<p>
+Already have an account?
+<a href="/login">Login</a>
+</p>
+
+</div>
+
+</body>
+</html>

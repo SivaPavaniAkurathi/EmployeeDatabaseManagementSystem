@@ -1,0 +1,14 @@
+<%@ page contentType="text/html;charset=UTF-8" language="java" %>
+
+<html>
+<body>
+
+<h1>Model Details</h1>
+Id:${id}
+<br></br>
+loc:${loc}
+<br></br>
+Name:${name}
+
+</body>
+</html>

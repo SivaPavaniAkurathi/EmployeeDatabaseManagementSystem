@@ -1,0 +1,9 @@
+spring.application.name=mvc-employee-management-system1
+spring.datasource.url=jdbc:mysql://localhost:3306/emsdb
+spring.datasource.username=root
+spring.datasource.password=Pavani@123
+
+spring.jpa.hibernate.ddl-auto=update
+spring.jpa.show-sql=true
+
+server.port=9090

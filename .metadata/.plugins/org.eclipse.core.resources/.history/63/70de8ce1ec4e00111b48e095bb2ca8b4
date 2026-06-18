@@ -1,0 +1,8 @@
+<html>
+	<body>
+		<h1>MOdel Data...!</h1>
+		<h2 th:text="${prod.pid}"></h2>
+		<h2>Name : <span th:text="${prod.pname}"></span></h2>
+		<h2>Price:<span th:text="${prod.pname}"</h2>
+	</body>
+</html>

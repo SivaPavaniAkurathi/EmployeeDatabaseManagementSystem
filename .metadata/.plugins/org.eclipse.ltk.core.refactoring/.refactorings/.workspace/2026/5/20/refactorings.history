@@ -1,0 +1,4 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<session version="1.0">
+<refactoring comment="Delete resource &apos;Sts_jpa_db&apos;" deleteContents="false" description="Delete resource &apos;Sts_jpa_db&apos;" element1="/Sts_jpa_db" flags="7" id="org.eclipse.ltk.core.refactoring.delete.resources" resources="1" stamp="1778675069326"/>
+</session>
